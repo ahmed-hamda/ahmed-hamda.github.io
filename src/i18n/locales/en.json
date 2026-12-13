@@ -128,6 +128,10 @@
       "tools": {
         "title": "Development Tools & Practices",
         "description": "Tools and practices used throughout development."
+      },
+      "data-engineering-bi": {
+        "title": "Data Engineering & Business Intelligence",
+        "description": "Building scalable data pipelines, dimensional models and interactive analytics solutions."
       }
     }
   },
@@ -243,7 +247,7 @@
   "projects": {
     "eyebrow": "Projects",
     "title": "My AI & Software Engineering Projects",
-    "intro": "Explore seven projects covering Computer Vision, Deep Learning, Generative AI, Machine Learning, IoT, and Software Engineering. Each project highlights the technical approach and my contributions.",
+    "intro": "Explore projects in Computer Vision, Deep Learning, Generative AI, Machine Learning, Data Engineering, Business Intelligence, IoT and Software Engineering. Each project highlights the technical approach and my contributions.",
     "featured": "Featured Project",
     "contributions": "Key Contributions",
     "github": "GitHub Repository",
@@ -338,6 +342,30 @@
           "Implemented user authentication and role-based access control using JWT.",
           "Integrated PostgreSQL, SQLAlchemy, and Supabase storage into the backend architecture.",
           "Connected the Android application to backend services using Retrofit."
+        ]
+      },
+      "smartproduction-ai": {
+        "title": "SmartProduction AI",
+        "subtitle": "ERP & Manufacturing Automation",
+        "description": "An academic team project integrating Odoo 19 Community and n8n to orchestrate SP-125 motorcycle production, from inventory analysis and procurement to manufacturing and campaign completion.",
+        "contributions": [
+          "Developed a custom Odoo module for production campaign management.",
+          "Integrated event-driven workflows for stock analysis, material requirements and supplier ranking by price and delivery time.",
+          "Automated draft requests for quotation while retaining human purchase approval.",
+          "Orchestrated subassembly and final manufacturing, with event-driven resumption and duplicate prevention.",
+          "Implemented event monitoring, notifications and automatic campaign closure."
+        ]
+      },
+      "nyc-urban-mobility": {
+        "title": "NYC Urban Mobility Analytics",
+        "subtitle": "Data Engineering & Business Intelligence with Databricks and Power BI",
+        "description": "An end-to-end academic team project analyzing New York City taxi mobility in 2025. The solution processes 49.31 million raw trip records and brings 46.75 million analytical trips into a Lakehouse architecture, combining taxi, geographic and weather data to support interactive business intelligence.",
+        "contributions": [
+          "Designed a Medallion Lakehouse architecture (Bronze, Silver and Gold) using Databricks, Apache Spark and Delta Lake.",
+          "Built multi-source ETL pipelines for Yellow and Green Taxi trips, the 265 taxi zones and hourly weather data using PySpark and Spark SQL.",
+          "Designed a dimensional constellation model and analytical aggregations to reduce the data volume imported into Power BI.",
+          "Implemented data quality checks and validated 42 business KPIs through SQL and DAX reconciliation.",
+          "Built eight interactive Power BI dashboards covering business performance, mobility demand, operations, financial analysis, geography, routes, weather and data quality."
         ]
       }
     }

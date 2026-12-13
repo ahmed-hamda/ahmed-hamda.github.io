@@ -46,6 +46,11 @@ export const skillCategories: SkillCategory[] = [
       'REST APIs',
       'JWT Authentication',
       'API Integration',
+      'Odoo',
+      'n8n',
+      'JSON-RPC',
+      'Webhooks',
+      'Workflow Automation',
     ],
   },
   {
@@ -81,6 +86,26 @@ export const skillCategories: SkillCategory[] = [
       'Data Augmentation',
       'SciPy',
     ],
+  },
+  {
+    "id": "data-engineering-bi",
+    "title": "Data Engineering & Business Intelligence",
+    "description": "Building scalable data pipelines, dimensional models and interactive analytics solutions.",
+    "icon": "database",
+    "skills": [
+      "Databricks",
+      "Apache Spark",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "Unity Catalog",
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "ETL",
+      "Medallion Architecture",
+      "Dimensional Modeling"
+    ]
   },
   {
     id: 'data',

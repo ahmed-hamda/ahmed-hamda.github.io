@@ -28,6 +28,194 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    "id": "nyc-urban-mobility",
+    "title": "NYC Urban Mobility Analytics",
+    "subtitle": "Data Engineering & Business Intelligence with Databricks and Power BI",
+    "description": "An end-to-end academic team project analyzing New York City taxi mobility in 2025. The solution processes 49.31 million raw trip records and brings 46.75 million analytical trips into a Lakehouse architecture, combining taxi, geographic and weather data to support interactive business intelligence.",
+    "contributions": [
+      "Designed a Medallion Lakehouse architecture (Bronze, Silver and Gold) using Databricks, Apache Spark and Delta Lake.",
+      "Built multi-source ETL pipelines for Yellow and Green Taxi trips, the 265 taxi zones and hourly weather data using PySpark and Spark SQL.",
+      "Designed a dimensional constellation model and analytical aggregations to reduce the data volume imported into Power BI.",
+      "Implemented data quality checks and validated 42 business KPIs through SQL and DAX reconciliation.",
+      "Built eight interactive Power BI dashboards covering business performance, mobility demand, operations, financial analysis, geography, routes, weather and data quality."
+    ],
+    "category": "Academic Project",
+    "year": "2026",
+    "featured": true,
+    "technologies": [
+      "Databricks",
+      "Apache Spark",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "Unity Catalog",
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "ETL",
+      "Medallion Architecture",
+      "Dimensional Modeling"
+    ],
+    "github": "https://github.com/ahmed-hamda/NYC-Urban-Mobility-Analytics",
+    "media": [
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/architecture-en.png",
+        "alt": "Medallion Lakehouse architecture — English"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/architecture-fr.png",
+        "alt": "Architecture Lakehouse Medallion — Français"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/gold-data-model.png",
+        "alt": "Gold dimensional data model before aggregation"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/powerbi-data-model.png",
+        "alt": "Power BI semantic model after aggregation"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/01-business-performance.png",
+        "alt": "Taxi business performance dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/02-mobility-demand.png",
+        "alt": "Mobility demand dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/03-operational-performance.png",
+        "alt": "Operational performance dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/04-financial-analysis.png",
+        "alt": "Financial analysis dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/05-geographic-analysis.png",
+        "alt": "Geographic analysis dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/06-route-analysis.png",
+        "alt": "Route analysis dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/07-weather-impact.png",
+        "alt": "Weather and mobility dashboard"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/nyc-urban-mobility/08-data-quality.png",
+        "alt": "Data quality dashboard"
+      }
+    ]
+  },
+  {
+    "id": "smartproduction-ai",
+    "title": "SmartProduction AI",
+    "subtitle": "ERP & Manufacturing Automation",
+    "description": "An academic team project integrating Odoo 19 Community and n8n to orchestrate SP-125 motorcycle production, from inventory analysis and procurement to manufacturing and campaign completion.",
+    "contributions": [
+      "Developed a custom Odoo module for production campaign management.",
+      "Integrated event-driven workflows for stock analysis, material requirements and supplier ranking by price and delivery time.",
+      "Automated draft requests for quotation while retaining human purchase approval.",
+      "Orchestrated subassembly and final manufacturing, with event-driven resumption and duplicate prevention.",
+      "Implemented event monitoring, notifications and automatic campaign closure."
+    ],
+    "category": "Academic Project",
+    "year": "2026",
+    "featured": true,
+    "technologies": [
+      "Odoo 19",
+      "Python",
+      "n8n",
+      "PostgreSQL",
+      "Odoo ORM",
+      "JSON-RPC",
+      "Webhooks",
+      "Event-Driven Architecture"
+    ],
+    "github": "https://github.com/ahmed-hamda/SmartProduction-AI",
+    "media": [
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/architecture-en.png",
+        "alt": "SmartProduction AI — architecture en"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/architecture-fr.png",
+        "alt": "SmartProduction AI — architecture fr"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/01-production-campaigns.png",
+        "alt": "SmartProduction AI — 01 production campaigns"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/02-campaign-creation.png",
+        "alt": "SmartProduction AI — 02 campaign creation"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/03-stock-requirements.png",
+        "alt": "SmartProduction AI — 03 stock requirements"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/04-bill-of-materials.png",
+        "alt": "SmartProduction AI — 04 bill of materials"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/05-n8n-workflow.png",
+        "alt": "SmartProduction AI — 05 n8n workflow"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/06-workflow-executions.png",
+        "alt": "SmartProduction AI — 06 workflow executions"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/07-event-monitoring.png",
+        "alt": "SmartProduction AI — 07 event monitoring"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/08-stock-shortage.png",
+        "alt": "SmartProduction AI — 08 stock shortage"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/09-supplier-rfq.png",
+        "alt": "SmartProduction AI — 09 supplier rfq"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/smartproduction-ai/10-completed-campaign.png",
+        "alt": "SmartProduction AI — 10 completed campaign"
+      },
+      {
+        "type": "video",
+        "src": "/images/projects/smartproduction-ai/smartproduction-demo.mp4",
+        "alt": "SmartProduction AI — smartproduction demo",
+        "poster": "/images/projects/smartproduction-ai/architecture-en.png"
+      }
+    ]
+  },
+  {
     id: 'visiontouch',
     title: 'VisionTouch',
     subtitle: 'Real-Time Object Detection for Accessibility',
